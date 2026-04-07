@@ -1,0 +1,30 @@
+body{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    background-color: black;
+}
+
+.h1{
+    width: 250px;
+    height: 250px;
+    background-color: gray;
+}
+.box-verde{
+    width: 250px;
+    height: 250px;
+    align-items: center;
+    text-shadow: 0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #0f0,
+    0 0 40px #0f0,
+    0 0 80px #0f0,
+    0 0 90px #0f0;
+}
+.box-azul{
+    width: 250px;
+    height: 250px;
+    background-color: blue;
+    border: 2px blue dotted;
+}
